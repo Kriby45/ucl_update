@@ -1,9 +1,9 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.5.0",
   "url": "https://3966485478533.gumroad.com/l/ucl/",
   "message": {
-    "English": "",
-    "Français": "",
-    "Español": ""
+    "English": "NEW:\n- Swap Controller\n- Always Draw On Top\n- Text controller\n- Settings: prefix and suffix, slider limits, colors\n- API to use the UCL library in your own tools\n- Installer that keeps your settings and controllers when updating\n\nFIXED:\n- Maya 2024 compatibility\n- Color Reset\n- Combine Shapes: shapes no longer move, child controllers are kept\n- OFFSET, CSTRN and Rename work on a whole FK chain\n\nHOW TO UPDATE (free):\n1. On the Gumroad page, click \"Already bought this? Get your download link\"\n2. Unzip UCL.zip (do not replace your current UCL folder yourself)\n3. Drag and drop drag_and_drop.py into the Maya viewport",
+    "Français": "AJOUTS :\n- Swap Controller\n- Always Draw On Top\n- Contrôleur Text\n- Paramètres : préfixes et suffixes, limites des sliders, couleurs\n- API pour utiliser la library UCL dans vos propres tools\n- Installateur qui conserve vos réglages et vos contrôleurs lors d'une mise à jour\n\nCORRECTIONS :\n- Compatibilité avec Maya 2024\n- Reset des couleurs\n- Combine Shapes : les formes ne bougent plus, les contrôleurs enfants sont conservés\n- OFFSET, CSTRN et Rename fonctionnent sur toute une chaîne FK\n\nPOUR METTRE À JOUR (gratuit) :\n1. Sur la page Gumroad, cliquez sur « Already bought this? Get your download link »\n2. Dézippez UCL.zip (ne remplacez pas vous-même votre dossier UCL actuel)\n3. Glissez-déposez drag_and_drop.py dans le viewport de Maya",
+    "Español": "NOVEDADES:\n- Swap Controller\n- Always Draw On Top\n- Controlador Text\n- Ajustes: prefijos y sufijos, límites de los sliders, colores\n- API para usar la biblioteca UCL en sus propias herramientas\n- Instalador que conserva sus ajustes y controladores al actualizar\n\nCORRECCIONES:\n- Compatibilidad con Maya 2024\n- Reset de los colores\n- Combine Shapes: las formas ya no se mueven, los controladores hijos se conservan\n- OFFSET, CSTRN y Rename funcionan en toda una cadena FK\n\nPARA ACTUALIZAR (gratis):\n1. En la página de Gumroad, haga clic en «Already bought this? Get your download link»\n2. Descomprima UCL.zip (no reemplace usted mismo su carpeta UCL actual)\n3. Arrastre drag_and_drop.py al viewport de Maya"
   }
 }
