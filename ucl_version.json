@@ -7,7 +7,7 @@
     "Español": "NOVEDADES:\n- Swap Controller\n- Always Draw On Top\n- Controlador Text\n- Ajustes: prefijos y sufijos, límites de los sliders, colores\n- API para usar la biblioteca UCL en sus propias herramientas\n- Instalador que conserva sus ajustes y controladores al actualizar\n\nCORRECCIONES:\n- Compatibilidad con Maya 2024\n- Reset de los colores\n- Combine Shapes: las formas ya no se mueven, los controladores hijos se conservan\n- OFFSET, CSTRN y Rename funcionan en toda una cadena FK\n\nPARA ACTUALIZAR (gratis):\n1. En la página de Gumroad, haga clic en «Already bought this? Get your download link»\n2. Descomprima UCL.zip (no reemplace usted mismo su carpeta UCL actual)\n3. Arrastre drag_and_drop.py al viewport de Maya"
   },
   "links": {
-    "tutorial": "https://www.youtube.com/watch?v=cEK1ZprffyQ",
+    "tutorial": "https://youtu.be/1jfujruCmmw",
     "website": "https://portfolio.kelyan-ribaudeau.workers.dev"
   }
 }
